@@ -1,0 +1,26 @@
+name: Build PDF
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: typst-community/setup-typst@v5
+      - name: Compile classic
+        run: typst compile classic/thesis.typ classic/thesis.pdf
+      - name: Compile example
+        run: typst compile --root . example/thesis.typ example.pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: thesis-pdfs
+          path: |
+            classic/thesis.pdf
+            example.pdf

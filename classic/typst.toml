@@ -1,0 +1,7 @@
+[package]
+name = "hse-thesis"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Adam Nashwan"]
+license = "MIT"
+description = "Typst-Portierung der offiziellen Thesis-Vorlage der Hochschule Esslingen (1:1-Nachbildung der LaTeX-Vorlage)."

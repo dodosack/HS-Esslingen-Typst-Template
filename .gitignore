@@ -1,0 +1,7 @@
+*.pdf
+!classic/thesis.pdf
+!example.pdf
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
